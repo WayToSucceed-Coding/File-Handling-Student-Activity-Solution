@@ -1,0 +1,14 @@
+Welcome to Python File Handling!
+Python makes working with files simple and fun.
+In this file, we will demonstrate:
+- Reading entire content at once
+- Reading line by line
+- Reading all lines as a list
+
+Remember:
+1. Always close files after opening.
+2. Use 'with' to handle files safely.
+3. Append mode adds content without overwriting.
+
+Happy coding!
+This line was appended.
